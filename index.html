@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BOOK ANNA - Instant Chat</title>
+
+<script>
+!function(f,b,e,v,n,t,s)
+// ... (rest of your pixel base code)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1143493090441364'); 
+fbq('track', 'PageView');
+</script>
+<noscript>
+  <img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=1143493090441364&ev=PageView&noscript=1"/>
+</noscript>
+<script>
+const whatsappLink = "https://wa.me/66864183906?text=I%20am%20interested%20in%20BOOK%20ANNA";
+const PIXEL_DELAY_MS = 100; 
+
+function initiateRedirect() {
+    // 💥 THIS IS THE NEW LINE THAT TRACKS THE LEAD EVENT
+    if (typeof fbq === 'function') {
+        fbq('track', 'Lead'); 
+    }
+    
+    // Introduces a short delay before navigating away
+    setTimeout(() => {
+        window.location.replace(whatsappLink);
+    }, PIXEL_DELAY_MS);
+}
+
+// ⏰ Auto-Redirect
+setTimeout(initiateRedirect, 1000); 
+function manualRedirect(){
+    initiateRedirect();
+}
+</script>
+</head>
